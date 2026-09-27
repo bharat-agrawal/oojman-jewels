@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OOjmen Jewelers — Rare Gems, Timeless Elegance</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;900&family=Raleway:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">OOJMEN</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="story.html">Story</a></li>
+    <li><a href="why-us.html">Why Us</a></li>
+    <li><a href="collections.html">Collections</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="gemCanvas"></canvas>
+
+  <div class="particles" id="particles"></div>
+
+  <div class="hero-content">
+    <p class="hero-sub">Est. 1972 · Jaipur · India</p>
+    <h1 class="hero-title">OOJMEN</h1>
+    <h2 class="hero-title-sub">Jewelers</h2>
+    <p class="hero-tagline">Where Rubies Bleed Fire &amp; Emeralds Hold Eternity</p>
+    <div class="hero-cta">
+      <a href="#gems" class="btn-primary">Explore Collection</a>
+      <a href="#" class="btn-outline">Book Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Pigeon Blood Rubies <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Colombian Emeralds <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Certified Gemstones <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Bespoke Jewelry <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">GIA Certified <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Handcrafted Masterpieces <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Pigeon Blood Rubies <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Colombian Emeralds <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Certified Gemstones <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Bespoke Jewelry <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">GIA Certified <span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Handcrafted Masterpieces <span class="marquee-dot">◆</span></span>
+  </div>
+</div>
+
+<!-- GEMS SECTION -->
+<section class="gems-section" id="gems">
+  <p class="section-label reveal">Our Finest Stones</p>
+  <h2 class="section-title reveal reveal-delay-1">Fire Born from the Earth's Heart</h2>
+
+  <div class="gems-grid">
+    <div class="gem-card reveal">
+      <canvas id="rubyCanvas" width="600" height="450"></canvas>
+      <div class="gem-card-overlay">
+        <span class="gem-card-tag ruby">Precious · Ruby</span>
+        <h3 class="gem-card-name">Pigeon Blood Ruby</h3>
+        <p class="gem-card-desc">The rarest hue among rubies — a pure, vivid red with a hint of blue. Sourced from the legendary Mogok Valley of Myanmar, each stone a testament to geological miracle.</p>
+      </div>
+    </div>
+
+    <div class="gem-card reveal reveal-delay-1">
+      <canvas id="emeraldCanvas" width="600" height="450"></canvas>
+      <div class="gem-card-overlay">
+        <span class="gem-card-tag emerald">Precious · Emerald</span>
+        <h3 class="gem-card-name">Muzo Colombian Emerald</h3>
+        <p class="gem-card-desc">Velvet-green depths that have mesmerized emperors for centuries. Hand-selected from the Muzo mines, carrying the finest jardin that marks true Colombian origin.</p>
+      </div>
+    </div>
+
+    <div class="gem-card reveal reveal-delay-2">
+      <canvas id="ruby2Canvas" width="600" height="450"></canvas>
+      <div class="gem-card-overlay">
+        <span class="gem-card-tag ruby">Exclusive · Ruby</span>
+        <h3 class="gem-card-name">Star Ruby Sphere</h3>
+        <p class="gem-card-desc">A six-rayed asterism floats within this cabochon ruby — a celestial phenomenon locked in crimson stone. Each star unique, no two alike in all the earth.</p>
+      </div>
+    </div>
+
+    <div class="gem-card reveal reveal-delay-3">
+      <canvas id="emerald2Canvas" width="600" height="450"></canvas>
+      <div class="gem-card-overlay">
+        <span class="gem-card-tag emerald">Exclusive · Emerald</span>
+        <h3 class="gem-card-name">Trapiche Emerald</h3>
+        <p class="gem-card-desc">Nature's most astonishing accident — a six-pointed dark carbon star grows within vivid emerald. One in a million. Found only in the Colombian highlands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="divider">
+  <div class="divider-line"></div>
+  <div class="divider-diamond"></div>
+  <div class="divider-line"></div>
+</div>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+  <p class="section-label reveal">Curated For You</p>
+  <h2 class="section-title reveal reveal-delay-1">Three Paths to Magnificence</h2>
+
+  <div class="collection-items">
+    <div class="col-item ruby-item reveal">
+      <svg class="col-icon" viewBox="0 0 70 70" fill="none">
+        <polygon points="35,5 65,20 65,50 35,65 5,50 5,20" fill="none" stroke="#E8174A" stroke-width="1.5" opacity="0.6"/>
+        <polygon points="35,15 55,25 55,45 35,55 15,45 15,25" fill="rgba(155,29,58,0.3)" stroke="#FF4D6D" stroke-width="1"/>
+        <polygon points="35,22 48,29 48,41 35,48 22,41 22,29" fill="rgba(232,23,74,0.4)" stroke="#FF6B88" stroke-width="0.5"/>
+        <line x1="35" y1="5" x2="35" y2="65" stroke="#FF4D6D" stroke-width="0.3" opacity="0.5"/>
+        <line x1="5" y1="20" x2="65" y2="50" stroke="#FF4D6D" stroke-width="0.3" opacity="0.5"/>
+        <line x1="5" y1="50" x2="65" y2="20" stroke="#FF4D6D" stroke-width="0.3" opacity="0.5"/>
+      </svg>
+      <h3 class="col-item-title">The Ruby Line</h3>
+      <p class="col-item-text">Bridal sets, statement rings, and heirloom pendants centered on the world's most prized rubies. Each piece certified and documented.</p>
+      <a href="#" class="col-link">Discover Rubies</a>
+    </div>
+
+    <div class="col-item gold-item reveal reveal-delay-1">
+      <svg class="col-icon" viewBox="0 0 70 70" fill="none">
+        <circle cx="35" cy="35" r="28" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
+        <circle cx="35" cy="35" r="20" fill="none" stroke="#F0D070" stroke-width="1.5"/>
+        <circle cx="35" cy="35" r="12" fill="rgba(201,168,76,0.3)" stroke="#C9A84C" stroke-width="0.8"/>
+        <circle cx="35" cy="35" r="5" fill="#F0D070"/>
+        <line x1="35" y1="7" x2="35" y2="15" stroke="#C9A84C" stroke-width="1.5"/>
+        <line x1="35" y1="55" x2="35" y2="63" stroke="#C9A84C" stroke-width="1.5"/>
+        <line x1="7" y1="35" x2="15" y2="35" stroke="#C9A84C" stroke-width="1.5"/>
+        <line x1="55" y1="35" x2="63" y2="35" stroke="#C9A84C" stroke-width="1.5"/>
+      </svg>
+      <h3 class="col-item-title">Bespoke Atelier</h3>
+      <p class="col-item-text">Commission a one-of-a-kind masterpiece. Work directly with our master goldsmiths to create jewelry that tells your singular story.</p>
+      <a href="#" class="col-link">Begin Commission</a>
+    </div>
+
+    <div class="col-item emerald-item reveal reveal-delay-2">
+      <svg class="col-icon" viewBox="0 0 70 70" fill="none">
+        <rect x="15" y="10" width="40" height="50" rx="4" fill="none" stroke="#10B97A" stroke-width="1.5" opacity="0.6"/>
+        <rect x="20" y="15" width="30" height="40" rx="2" fill="rgba(10,92,54,0.35)" stroke="#2EE89A" stroke-width="1"/>
+        <rect x="25" y="20" width="20" height="30" rx="1" fill="rgba(16,185,122,0.3)" stroke="#2EE89A" stroke-width="0.5"/>
+        <line x1="15" y1="28" x2="55" y2="28" stroke="#10B97A" stroke-width="0.4" opacity="0.6"/>
+        <line x1="15" y1="42" x2="55" y2="42" stroke="#10B97A" stroke-width="0.4" opacity="0.6"/>
+        <line x1="28" y1="10" x2="28" y2="60" stroke="#10B97A" stroke-width="0.4" opacity="0.6"/>
+        <line x1="42" y1="10" x2="42" y2="60" stroke="#10B97A" stroke-width="0.4" opacity="0.6"/>
+      </svg>
+      <h3 class="col-item-title">The Emerald Line</h3>
+      <p class="col-item-text">Colombian, Zambian, and Brazilian emeralds set in 22k gold and platinum. From art deco cuts to classic step cuts that honor the stone's natural depth.</p>
+      <a href="#" class="col-link">Discover Emeralds</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+  <p class="testimonial-text reveal">"OOjmen set my grandmother's ruby into a ring that my daughter now wears on her wedding finger. Three generations, one stone, one family — that is what their craft means to us."</p>
+  <p class="testimonial-author reveal reveal-delay-1">— Priya Malhotra · Delhi, 2023</p>
+</section>
+
+<!-- DIVIDER -->
+<div class="divider">
+  <div class="divider-line"></div>
+  <div class="divider-diamond"></div>
+  <div class="divider-line"></div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">OOJMEN</div>
+      <div class="footer-brand-sub">Jewelers since 1972</div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#">Ruby Rings</a></li>
+          <li><a href="#">Emerald Pendants</a></li>
+          <li><a href="#">Bridal Sets</a></li>
+          <li><a href="#">Bespoke</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Gem Certification</a></li>
+          <li><a href="#">Stone Sourcing</a></li>
+          <li><a href="#">Restoration</a></li>
+          <li><a href="#">Valuation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="contact.html">Johari Bazaar, Jaipur</a></li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:info@oojmen.com">info@oojmen.com</a></li>
+          <li><a href="contact.html">Mon–Sat, 10–7pm</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 OOjmen Jewelers. All rights reserved. Jaipur, Rajasthan.</p>
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Pinterest</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+
+<script>
+// Particles
+const particlesEl = document.getElementById('particles');
+const colors = ['#FF4D6D','#E8174A','#2EE89A','#10B97A','#F0D070','#C9A84C'];
+for (let i = 0; i < 50; i++) {
+  const p = document.createElement('div');
+  p.className = 'particle';
+  p.style.cssText = `
+    left: ${Math.random() * 100}%;
+    width: ${Math.random() * 4 + 1}px;
+    height: ${Math.random() * 4 + 1}px;
+    background: ${colors[Math.floor(Math.random() * colors.length)]};
+    animation-duration: ${Math.random() * 12 + 8}s;
+    animation-delay: ${Math.random() * 10}s;
+    filter: blur(${Math.random() > 0.5 ? 1 : 0}px);
+  `;
+  particlesEl.appendChild(p);
+}
+
+// Hero gem canvas
+function drawHeroGems() {
+  const canvas = document.getElementById('gemCanvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const W = canvas.width, H = canvas.height;
+
+  function drawGem(cx, cy, size, color1, color2, color3, rot) {
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(rot);
+
+    // Outer glow
+    const grd = ctx.createRadialGradient(0, 0, size * 0.2, 0, 0, size * 1.4);
+    grd.addColorStop(0, color1.replace(')', ',0.25)').replace('rgb', 'rgba'));
+    grd.addColorStop(1, 'transparent');
+    ctx.fillStyle = grd;
+    ctx.beginPath();
+    ctx.arc(0, 0, size * 1.4, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Gem facets
+    const pts = [];
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2;
+      pts.push([Math.cos(a) * size, Math.sin(a) * size]);
+    }
+
+    // Draw facets
+    for (let i = 0; i < 8; i++) {
+      const n = (i + 1) % 8;
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(pts[i][0], pts[i][1]);
+      ctx.lineTo(pts[n][0], pts[n][1]);
+      ctx.closePath();
+      const brightness = 0.4 + (Math.sin(i * 0.8) + 1) * 0.35;
+      const g2 = ctx.createLinearGradient(pts[i][0], pts[i][1], 0, 0);
+      g2.addColorStop(0, color1);
+      g2.addColorStop(0.5, color2);
+      g2.addColorStop(1, color3);
+      ctx.fillStyle = g2;
+      ctx.globalAlpha = brightness * 0.7;
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.15)';
+      ctx.lineWidth = 0.5;
+      ctx.stroke();
+    }
+
+    // Highlight
+    ctx.globalAlpha = 0.5;
+    ctx.beginPath();
+    ctx.ellipse(-size * 0.2, -size * 0.2, size * 0.3, size * 0.15, -0.7, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(255,255,255,0.6)';
+    ctx.fill();
+
+    ctx.restore();
+  }
+
+  ctx.clearRect(0, 0, W, H);
+
+  // Large rubies
+  drawGem(W * 0.08, H * 0.3, 70, 'rgb(232,23,74)', 'rgb(155,29,58)', 'rgb(80,0,20)', 0.3);
+  drawGem(W * 0.92, H * 0.7, 90, 'rgb(232,23,74)', 'rgb(180,30,60)', 'rgb(80,0,20)', -0.5);
+  drawGem(W * 0.15, H * 0.75, 45, 'rgb(255,77,109)', 'rgb(155,29,58)', 'rgb(60,0,15)', 1.2);
+
+  // Large emeralds
+  drawGem(W * 0.88, H * 0.2, 65, 'rgb(46,232,154)', 'rgb(10,92,54)', 'rgb(0,40,20)', -0.4);
+  drawGem(W * 0.05, H * 0.6, 80, 'rgb(16,185,122)', 'rgb(10,92,54)', 'rgb(0,50,25)', 0.8);
+  drawGem(W * 0.82, H * 0.55, 40, 'rgb(46,232,154)', 'rgb(10,92,54)', 'rgb(0,40,20)', 1.5);
+
+  // Small scattered
+  [[0.3,0.1,20,'ruby'],[0.7,0.15,15,'em'],[0.45,0.85,18,'ruby'],[0.6,0.8,22,'em'],
+   [0.2,0.5,12,'ruby'],[0.75,0.45,14,'em'],[0.55,0.25,10,'ruby'],[0.35,0.65,16,'em']].forEach(([x,y,s,t]) => {
+    if (t === 'ruby') drawGem(W*x, H*y, s, 'rgb(255,77,109)', 'rgb(155,29,58)', 'rgb(80,0,20)', Math.random()*3);
+    else drawGem(W*x, H*y, s, 'rgb(46,232,154)', 'rgb(10,92,54)', 'rgb(0,40,20)', Math.random()*3);
+  });
+}
+
+drawHeroGems();
+window.addEventListener('resize', drawHeroGems);
+
+// Section gem canvases
+function drawRubyGem(canvasId, variant) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+
+  if (variant === 'ruby1' || variant === 'ruby2') {
+    // Black background with rich red
+    ctx.fillStyle = '#0a0004';
+    ctx.fillRect(0, 0, W, H);
+
+    const cx = W / 2, cy = H / 2;
+
+    // Ambient glow
+    const bg = ctx.createRadialGradient(cx, cy, 0, cx, cy, W * 0.6);
+    bg.addColorStop(0, 'rgba(155,29,58,0.4)');
+    bg.addColorStop(0.5, 'rgba(80,0,20,0.2)');
+    bg.addColorStop(1, 'transparent');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Main gem — octagonal
+    const size = variant === 'ruby2' ? 130 : 150;
+    const sides = 8;
+    const pts = [];
+    for (let i = 0; i < sides; i++) {
+      const a = (i / sides) * Math.PI * 2 - Math.PI / 8;
+      pts.push([cx + Math.cos(a) * size, cy + Math.sin(a) * size]);
+    }
+
+    // Facets
+    for (let i = 0; i < sides; i++) {
+      const n = (i + 1) % sides;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(pts[i][0], pts[i][1]);
+      ctx.lineTo(pts[n][0], pts[n][1]);
+      ctx.closePath();
+      const g = ctx.createLinearGradient(cx, cy, pts[i][0], pts[i][1]);
+      const bright = [
+        ['rgba(255,100,130,1)', 'rgba(200,30,60,1)', 'rgba(140,10,40,1)'],
+        ['rgba(220,40,80,1)', 'rgba(180,20,50,1)', 'rgba(100,5,20,1)'],
+        ['rgba(255,120,150,1)', 'rgba(210,35,70,1)', 'rgba(130,8,30,1)'],
+        ['rgba(200,15,50,1)', 'rgba(150,10,35,1)', 'rgba(80,0,15,1)'],
+      ][i % 4];
+      g.addColorStop(0, bright[0]);
+      g.addColorStop(0.5, bright[1]);
+      g.addColorStop(1, bright[2]);
+      ctx.fillStyle = g;
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,150,170,0.2)';
+      ctx.lineWidth = 0.8;
+      ctx.stroke();
+    }
+
+    // Star for ruby2
+    if (variant === 'ruby2') {
+      ctx.save();
+      ctx.translate(cx, cy);
+      for (let i = 0; i < 6; i++) {
+        const a = (i / 6) * Math.PI * 2;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(Math.cos(a) * size * 0.9, Math.sin(a) * size * 0.9);
+        ctx.strokeStyle = 'rgba(255,220,230,0.6)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    // Highlight
+    ctx.beginPath();
+    ctx.ellipse(cx - size * 0.25, cy - size * 0.3, size * 0.35, size * 0.15, -0.6, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(255,255,255,0.5)';
+    ctx.fill();
+
+    // Table facet
+    const tableSize = size * 0.45;
+    const tablePts = [];
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2 - Math.PI / 8;
+      tablePts.push([cx + Math.cos(a) * tableSize, cy + Math.sin(a) * tableSize]);
+    }
+    ctx.beginPath();
+    tablePts.forEach((p, i) => i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]));
+    ctx.closePath();
+    const tg = ctx.createRadialGradient(cx, cy, 0, cx, cy, tableSize);
+    tg.addColorStop(0, 'rgba(255,180,200,0.4)');
+    tg.addColorStop(1, 'rgba(180,20,50,0.1)');
+    ctx.fillStyle = tg;
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,180,200,0.4)';
+    ctx.stroke();
+
+    // Depth lines
+    pts.forEach(p => {
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(p[0], p[1]);
+      ctx.strokeStyle = 'rgba(255,100,130,0.1)';
+      ctx.lineWidth = 0.5;
+      ctx.stroke();
+    });
+
+    // Scattered sparkles
+    for (let i = 0; i < 30; i++) {
+      const a = Math.random() * Math.PI * 2;
+      const r = Math.random() * size * 0.8;
+      const sx = cx + Math.cos(a) * r;
+      const sy = cy + Math.sin(a) * r;
+      ctx.beginPath();
+      ctx.arc(sx, sy, Math.random() * 2, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255,${180 + Math.random() * 75},${180 + Math.random() * 75},${Math.random() * 0.8})`;
+      ctx.fill();
+    }
+
+  } else {
+    // EMERALD
+    ctx.fillStyle = '#000e06';
+    ctx.fillRect(0, 0, W, H);
+
+    const cx = W / 2, cy = H / 2;
+    const bg = ctx.createRadialGradient(cx, cy, 0, cx, cy, W * 0.6);
+    bg.addColorStop(0, 'rgba(10,92,54,0.45)');
+    bg.addColorStop(0.5, 'rgba(0,50,25,0.2)');
+    bg.addColorStop(1, 'transparent');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Emerald cut — rectangular with cut corners
+    const ew = variant === 'emerald2' ? 100 : 120;
+    const eh = variant === 'emerald2' ? 155 : 175;
+    const cut = 20;
+
+    function emeraldPath(w, h, c, ox, oy) {
+      ctx.beginPath();
+      ctx.moveTo(ox - w + c, oy - h);
+      ctx.lineTo(ox + w - c, oy - h);
+      ctx.lineTo(ox + w, oy - h + c);
+      ctx.lineTo(ox + w, oy + h - c);
+      ctx.lineTo(ox + w - c, oy + h);
+      ctx.lineTo(ox - w + c, oy + h);
+      ctx.lineTo(ox - w, oy + h - c);
+      ctx.lineTo(ox - w, oy - h + c);
+      ctx.closePath();
+    }
+
+    // Outer facets
+    const layers = [
+      {w: ew, h: eh, cut: cut, alpha: 1},
+    ];
+
+    // Background fill
+    emeraldPath(ew, eh, cut, cx, cy);
+    const gemGrad = ctx.createLinearGradient(cx - ew, cy - eh, cx + ew, cy + eh);
+    gemGrad.addColorStop(0, 'rgba(46,232,154,0.9)');
+    gemGrad.addColorStop(0.3, 'rgba(16,140,80,0.95)');
+    gemGrad.addColorStop(0.6, 'rgba(5,70,35,0.9)');
+    gemGrad.addColorStop(1, 'rgba(2,40,18,0.95)');
+    ctx.fillStyle = gemGrad;
+    ctx.fill();
+
+    // Step cut lines
+    ctx.save();
+    ctx.clip();
+    const steps = 6;
+    for (let s = 0; s < steps; s++) {
+      const f = (s + 1) / (steps + 1);
+      const sw = ew * f, sh = eh * f, sc = cut * f;
+      emeraldPath(sw, sh, sc, cx, cy);
+      ctx.strokeStyle = `rgba(150,255,200,${0.15 - s * 0.015})`;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+
+    // Jardin (natural inclusions)
+    if (variant === 'emerald2') {
+      // Trapiche star
+      ctx.strokeStyle = 'rgba(0,20,10,0.8)';
+      ctx.lineWidth = 1.5;
+      for (let i = 0; i < 6; i++) {
+        const a = (i / 6) * Math.PI * 2;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(cx + Math.cos(a) * ew * 0.85, cy + Math.sin(a) * eh * 0.85);
+        ctx.stroke();
+      }
+    } else {
+      for (let i = 0; i < 8; i++) {
+        ctx.beginPath();
+        ctx.moveTo(cx + (Math.random() - 0.5) * ew, cy + (Math.random() - 0.5) * eh);
+        ctx.lineTo(cx + (Math.random() - 0.5) * ew, cy + (Math.random() - 0.5) * eh);
+        ctx.strokeStyle = `rgba(0,30,15,${0.2 + Math.random() * 0.3})`;
+        ctx.lineWidth = 0.5 + Math.random();
+        ctx.stroke();
+      }
+    }
+    ctx.restore();
+
+    // Outer stroke
+    emeraldPath(ew, eh, cut, cx, cy);
+    ctx.strokeStyle = 'rgba(100,255,180,0.35)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    // Highlight
+    ctx.beginPath();
+    ctx.ellipse(cx - ew * 0.3, cy - eh * 0.4, ew * 0.35, eh * 0.12, -0.3, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(255,255,255,0.45)';
+    ctx.fill();
+
+    // Sparkles
+    for (let i = 0; i < 25; i++) {
+      const sx = cx + (Math.random() - 0.5) * ew * 1.5;
+      const sy = cy + (Math.random() - 0.5) * eh * 1.5;
+      ctx.beginPath();
+      ctx.arc(sx, sy, Math.random() * 1.5, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(100,255,180,${Math.random() * 0.7})`;
+      ctx.fill();
+    }
+  }
+}
+
+// Draw all gem canvases
+function initGemCanvases() {
+  const targets = [
+    ['rubyCanvas', 600, 450, 'ruby1'],
+    ['emeraldCanvas', 600, 450, 'emerald1'],
+    ['ruby2Canvas', 600, 450, 'ruby2'],
+    ['emerald2Canvas', 600, 450, 'emerald2'],
+  ];
+  targets.forEach(([id, w, h, v]) => {
+    const c = document.getElementById(id);
+    if (c) { c.width = w; c.height = h; drawRubyGem(id, v); }
+  });
+}
+initGemCanvases();
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+reveals.forEach(r => obs.observe(r));
+
+// Animated hero canvas loop (subtle shimmer)
+let shimmerT = 0;
+function shimmerLoop() {
+  shimmerT += 0.005;
+  const c = document.getElementById('gemCanvas');
+  if (!c) return;
+  const ctx = c.getContext('2d');
+  const W = c.width, H = c.height;
+  // Just a pulsing overlay
+  ctx.save();
+  ctx.globalAlpha = 0.03 * Math.abs(Math.sin(shimmerT));
+  ctx.fillStyle = Math.sin(shimmerT) > 0 ? '#9B1D3A' : '#0A5C36';
+  ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+  requestAnimationFrame(shimmerLoop);
+}
+shimmerLoop();
+</script>
+</body>
+</html>

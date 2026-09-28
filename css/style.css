@@ -398,7 +398,7 @@
     overflow: hidden;
   }
   .collections::before {
-    content: 'OOJMEN';
+    content: 'OOJMAN';
     position: absolute;
     font-family: 'Cinzel', serif;
     font-size: 20vw;
@@ -1375,7 +1375,7 @@
   .about-page::before,
   .story-page::before,
   .why-page::before {
-    content: 'OOJMEN';
+    content: 'OOJMAN';
     position: absolute;
     inset: 50% auto auto 50%;
     transform: translate(-50%, -50%);

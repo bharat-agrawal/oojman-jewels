@@ -109,7 +109,7 @@
                     </div>
                 </div>
             </div>
-            <form class="contact-form" action="https://formspree.io/f/mnqvydqk" method="POST">
+            <form id="contact-form" class="contact-form" enctype="multipart/form-data">
                 <div class="form-heading">
                     <span class="card-label">Request an appointment</span>
                     <h3>Tell us about your enquiry</h3>
@@ -118,37 +118,70 @@
 
                 <div class="form-grid">
                     <div class="form-group">
-                        <label for="name">Full name <span aria-hidden="true">*</span></label>
-                        <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+                        <label for="name">Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Name" autocomplete="name" required>
                     </div>
                     <div class="form-group">
-                        <label for="phone">Phone number</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel">
+                        <label for="company"> Company Name</label>
+                        <input type="text" id="company" name="company" placeholder="Company Name" autocomplete="organization">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country"> Country </label>
+                        <input type="text" id="country" name="country" placeholder="Country" autocomplete="country">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="state"> State </label>
+                        <input type="text" id="state" name="state" placeholder="State" autocomplete="address-level1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city"> City </label>
+                        <input type="text" id="city" name="city" placeholder="City" autocomplete="address-level2">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pin">Pin/Zip Code </label>
+                        <input type="text" id="pin" name="pin" placeholder="Pin/Zip Code" autocomplete="postal-code">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone/Whatsapp number <span aria-hidden="true">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel" required>
                     </div>
                     <div class="form-group">
                         <label for="email">Email address <span aria-hidden="true">*</span></label>
-                        <input type="email" id="email" name="_replyto" placeholder="you@example.com" autocomplete="email" required>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
                     </div>
                     <div class="form-group">
-                        <label for="interest">I am interested in</label>
+                        <label for="interest">Product Interest </label>
                         <select id="interest" name="interest">
-                            <option value="Private consultation">Private consultation</option>
-                            <option value="Bespoke jewellery">Bespoke jewellery</option>
-                            <option value="Gem sourcing">Gem sourcing</option>
-                            <option value="Heirloom restoration">Heirloom restoration</option>
-                            <option value="General enquiry">General enquiry</option>
+                            <option value="Emerald">Emerald </option>
+                            <option value="Ruby">Ruby </option>
+                            <option value="Other">Other</option>
                         </select>
                     </div>
+                    <div class="form-group">
+                        <label for="quantity"> Approximate Quantity / Requirement</label>
+                        <input type="text" id="quantity" name="quantity">
+                    </div>
                     <div class="form-group form-group-full">
-                        <label for="message">Message <span aria-hidden="true">*</span></label>
+                        <label for="message"> Message / Inquiry <span aria-hidden="true">*</span></label>
                         <textarea id="message" name="message" rows="5" placeholder="Tell us what you are looking for..." required></textarea>
                         <small>We usually respond within one business day.</small>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <label for="requirement-image">Upload Requirement / Reference Image</label>
+                        <input class="form-file-input" type="file" id="requirement-image" name="requirement_image" accept="image/*" multiple>
+                        <div class="image-preview-list" id="requirement-image-previews" aria-live="polite"></div>
+                        <small>Upload a JPG, PNG, or other supported image file.</small>
                     </div>
                 </div>
 
                 <input type="hidden" name="_subject" value="New appointment enquiry - OOJMAN">
                 <button type="submit" class="form-submit">
-                    <span>Send enquiry</span>
+                    <span>Send Inquiry</span>
                     <span class="submit-arrow" aria-hidden="true">→</span>
                 </button>
             </form>
@@ -168,37 +201,35 @@
     </section>
     <footer id="contact">
         <div class="footer-top">
-            <div>
-                <div class="footer-brand">Oojman Jewels</div>
-                <div class="footer-brand-sub">A Ray of Khandelwal Jewellers</div>
-                <div class="footer-brand-sub">Carrying a Legacy of Trust Since 1975</div>
+            <div class="footer-brand-lockup">
+                <a class="footer-brand" href="index.html" aria-label="Oojman Jewels home">
+                    <span class="footer-brand-name">OOJMAN</span>
+                    <span class="footer-brand-type">JEWELS</span>
+                </a>
+                <div class="footer-brand-divider" aria-hidden="true"><span>◆</span></div>
+                <p class="footer-brand-sub">A Ray of Khandelwal Jewellers</p>
+                <p class="footer-brand-legacy">Carrying a legacy of trust <span>since 1975</span></p>
             </div>
             <div class="footer-links">
                 <div class="footer-col">
-                    <h4>Collections</h4>
+                    <h4>Menu</h4>
                     <ul>
-                        <li><a href="#">Ruby Rings</a></li>
-                        <li><a href="#">Emerald Pendants</a></li>
-                        <li><a href="#">Bridal Sets</a></li>
-                        <li><a href="#">Bespoke</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#">Gem Certification</a></li>
-                        <li><a href="#">Stone Sourcing</a></li>
-                        <li><a href="#">Restoration</a></li>
-                        <li><a href="#">Valuation</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="story.html">Story</a></li>
+                        <li><a href="why-us.html">Why Us</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Visit</h4>
                     <ul>
-                        <li><a href="#">Johari Bazaar, Jaipur</a></li>
-                        <li><a href="#">+91 70627 77764</a></li>
-                        <li><a href="#">info@oojman.com</a></li>
-                        <li><a href="#">Mon–Sat, 10–7pm</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Johari+Bazaar%2C+Jaipur%2C+Rajasthan%2C+India" target="_blank" rel="noopener noreferrer">Johari Bazaar, Jaipur, Rajasthan, India</a></li>
+                        <li><a href="tel:+917062777764">Phone: +91 70627 77764</a></li>
+                        <li><a href="https://wa.me/917062777764">WhatsApp: +91 70627 77764</a></li>
+                        <li><a href="mailto:info@oojman.com">info@oojman.com</a></li>
+                        <li><span>Monday to Saturday · 10:00 AM – 7:00 PM</span></li>
                     </ul>
                 </div>
             </div>
@@ -212,7 +243,32 @@
             </div>
         </div>
     </footer>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
+<script type="text/javascript">
+    (function() {
+      // 2. Initialize with your Public Key
+      emailjs.init({
+        publicKey: "zAj809JJh0CS0VF4q",
+      });
+    })();
+  </script>
+
+  <script type="text/javascript">
+    // 4. Listen for form submission
+    document.getElementById('contact-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      emailjs.sendForm('service_ip3zzmk', 'template_77b8igq', this)
+        .then(() => {
+          alert('Message sent successfully!');
+          this.reset();
+        }, (error) => {
+          console.error('Failed to send:', error);
+          alert('Something went wrong. Please try again.');
+        });
+    });
+  </script>
 <script src="js/scripts.js"></script>
 </body>
 </html>

@@ -43,3 +43,47 @@ document.addEventListener('mousemove', event => {
     ring.style.top = ry + 'px';
     requestAnimationFrame(animCursor);
 })();
+
+const imageInput = document.getElementById('requirement-image');
+const imagePreviews = document.getElementById('requirement-image-previews');
+
+if (imageInput && imagePreviews) {
+    const previewUrls = [];
+
+    const renderImagePreviews = () => {
+        previewUrls.forEach(url => URL.revokeObjectURL(url));
+        previewUrls.length = 0;
+        imagePreviews.replaceChildren();
+
+        Array.from(imageInput.files).forEach((file, index) => {
+            const previewUrl = URL.createObjectURL(file);
+            previewUrls.push(previewUrl);
+
+            const item = document.createElement('div');
+            item.className = 'image-preview-item';
+
+            const image = document.createElement('img');
+            image.src = previewUrl;
+            image.alt = file.name;
+
+            const removeButton = document.createElement('button');
+            removeButton.type = 'button';
+            removeButton.className = 'image-preview-remove';
+            removeButton.setAttribute('aria-label', `Remove ${file.name}`);
+            removeButton.textContent = '\u00d7';
+            removeButton.addEventListener('click', () => {
+                const files = Array.from(imageInput.files);
+                files.splice(index, 1);
+                const updatedFiles = new DataTransfer();
+                files.forEach(selectedFile => updatedFiles.items.add(selectedFile));
+                imageInput.files = updatedFiles.files;
+                renderImagePreviews();
+            });
+
+            item.append(image, removeButton);
+            imagePreviews.append(item);
+        });
+    };
+
+    imageInput.addEventListener('change', renderImagePreviews);
+}

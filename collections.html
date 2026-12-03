@@ -52,66 +52,19 @@
     </div>
 
     <section class="collections-page">
-        <div class="collections-grid">
-            <article class="collection-feature ruby-feature">
-                <div class="feature-topline">Ruby Collection</div>
-                <h2>Fire in Every Cut.</h2>
-                <p>Our ruby pieces are centered on the rarest pigeon-blood tones and luminous crimson brilliance, designed for daily elegance and lifelong heirlooms.</p>
-                <ul class="feature-list">
-                    <li><strong>Signature pieces:</strong> Rings, bridal sets, necklaces</li>
-                    <li><strong>Origins:</strong> Myanmar, Thailand, and Mozambique</li>
-                    <li><strong>Finish:</strong> 18k/22k gold, rose gold, platinum</li>
-                </ul>
-            </article>
-
-            <article class="collection-feature emerald-feature">
-                <div class="feature-topline">Emerald Collection</div>
-                <h2>Verdant Depth. Timeless Beauty.</h2>
-                <p>Emeralds from Colombia and Zambia bring lush, theatrical color into refined silhouettes that celebrate nature's most vivid green.</p>
-                <ul class="feature-list">
-                    <li><strong>Signature pieces:</strong> Pendants, earrings, statement rings</li>
-                    <li><strong>Origins:</strong> Colombia, Zambia, Brazil</li>
-                    <li><strong>Finish:</strong> Yellow gold and sculptural modern settings</li>
-                </ul>
-            </article>
-        </div>
-
-        <div class="range-grid">
-            <div class="range-card ruby">
-                <span class="range-tag">Ruby</span>
-                <h3>Ruby Heirloom Rings</h3>
-                <p>Bold red stones with elegant profiles for the most meaningful occasions.</p>
-            </div>
-
-            <div class="range-card ruby">
-                <span class="range-tag">Ruby</span>
-                <h3>Ruby Pendants</h3>
-                <p>Signature drops and sculptural forms that glow from every angle.</p>
-            </div>
-
-            <div class="range-card emerald">
-                <span class="range-tag">Emerald</span>
-                <h3>Emerald Solitaires</h3>
-                <p>Classic settings that let the stone's natural richness become the focus.</p>
-            </div>
-
-            <div class="range-card emerald">
-                <span class="range-tag">Emerald</span>
-                <h3>Emerald Earrings</h3>
-                <p>Architectural designs that balance glamour with modern elegance.</p>
-            </div>
-        </div>
-
-        <section class="product-showcase">
-            <div class="section-header">
-                <p class="section-label">Featured Pieces</p>
-                <h2 class="section-title">Curated Gemstone Masterpieces</h2>
-            </div>
-
-            <div class="product-grid">
+        <section class="category-section" id="ruby-collection" aria-labelledby="ruby-heading">
+            <header class="category-banner ruby-banner">
+                <div class="category-banner-content">
+                    <p class="section-label">The Ruby Collection</p>
+                    <h2 id="ruby-heading">A rare fire, made eternal.</h2>
+                    <p>Discover vivid crimson gemstones and heirloom designs, shaped by hand in Jaipur.</p>
+                </div>
+                <span class="category-banner-stone" aria-hidden="true"></span>
+            </header>
+            <div class="product-grid" aria-label="Ruby jewellery">
                 <article class="product-card ruby-card">
                     <div class="product-visual ruby-visual">
-                        <span>Ruby</span>
+                        <span>Ruby · 01</span>
                     </div>
                     <div class="product-body">
                         <div class="product-meta">
@@ -133,33 +86,9 @@
                     </div>
                 </article>
 
-                <article class="product-card emerald-card">
-                    <div class="product-visual emerald-visual">
-                        <span>Emerald</span>
-                    </div>
-                    <div class="product-body">
-                        <div class="product-meta">
-                            <span class="stone-tag emerald-tag">Emerald</span>
-                            <span class="product-code">EM-118</span>
-                        </div>
-                        <h3>Velvet Emerald Solitaire</h3>
-                        <p>22k gold · 2.10 ct Colombian emerald</p>
-                        <div class="product-price-row">
-                            <span class="price-label">Starting at</span>
-                            <span class="price">$11,200</span>
-                        </div>
-                        <ul class="product-features">
-                            <li>Mine-to-market sourcing</li>
-                            <li>Expert cut</li>
-                            <li>Private viewing</li>
-                        </ul>
-                        <a href="product-detail.html" class="btn-outline">Enquire</a>
-                    </div>
-                </article>
-
                 <article class="product-card ruby-card">
                     <div class="product-visual ruby-visual">
-                        <span>Ruby</span>
+                        <span>Ruby · 02</span>
                     </div>
                     <div class="product-body">
                         <div class="product-meta">
@@ -180,10 +109,45 @@
                         <a href="product-detail.html" class="btn-outline">Enquire</a>
                     </div>
                 </article>
+            </div>
+        </section>
 
+        <section class="category-section" id="emerald-collection" aria-labelledby="emerald-heading">
+            <header class="category-banner emerald-banner">
+                <div class="category-banner-content">
+                    <p class="section-label">The Emerald Collection</p>
+                    <h2 id="emerald-heading">Green, in its most graceful form.</h2>
+                    <p>Explore lush, luminous emeralds set in considered silhouettes with lasting character.</p>
+                </div>
+                <span class="category-banner-stone" aria-hidden="true"></span>
+            </header>
+            <div class="product-grid" aria-label="Emerald jewellery">
                 <article class="product-card emerald-card">
                     <div class="product-visual emerald-visual">
-                        <span>Emerald</span>
+                        <span>Emerald · 01</span>
+                    </div>
+                    <div class="product-body">
+                        <div class="product-meta">
+                            <span class="stone-tag emerald-tag">Emerald</span>
+                            <span class="product-code">EM-118</span>
+                        </div>
+                        <h3>Velvet Emerald Solitaire</h3>
+                        <p>22k gold · 2.10 ct Colombian emerald</p>
+                        <div class="product-price-row">
+                            <span class="price-label">Starting at</span>
+                            <span class="price">$11,200</span>
+                        </div>
+                        <ul class="product-features">
+                            <li>Mine-to-market sourcing</li>
+                            <li>Expert cut</li>
+                            <li>Private viewing</li>
+                        </ul>
+                        <a href="product-detail.html" class="btn-outline">Enquire</a>
+                    </div>
+                </article>
+                <article class="product-card emerald-card">
+                    <div class="product-visual emerald-visual">
+                        <span>Emerald · 02</span>
                     </div>
                     <div class="product-body">
                         <div class="product-meta">
@@ -215,10 +179,14 @@
 
     <footer id="contact">
         <div class="footer-top">
-            <div>
-                <div class="footer-brand">Oojman Jewels</div>
-                <div class="footer-brand-sub">A Ray of Khandelwal Jewellers</div>
-                <div class="footer-brand-sub">Carrying a Legacy of Trust Since 1975</div>
+            <div class="footer-brand-lockup">
+                <a class="footer-brand" href="index.html" aria-label="Oojman Jewels home">
+                    <span class="footer-brand-name">OOJMAN</span>
+                    <span class="footer-brand-type">JEWELS</span>
+                </a>
+                <div class="footer-brand-divider" aria-hidden="true"><span>◆</span></div>
+                <p class="footer-brand-sub">A Ray of Khandelwal Jewellers</p>
+                <p class="footer-brand-legacy">Carrying a legacy of trust <span>since 1975</span></p>
             </div>
             <div class="footer-links">
                 <div class="footer-col">
